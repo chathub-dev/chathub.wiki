@@ -8,6 +8,4 @@ Then you can open ChatHub in side panel by following these steps:
 
 ## Feature preview
 
-It works like this
-
 <img width="1261" alt="image" src="https://github.com/chathub-dev/chathub/assets/321947/fcef5985-b958-4461-82c8-478df2f5416d">
