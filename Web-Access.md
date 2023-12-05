@@ -4,10 +4,10 @@ This is an experimental feature that allows you to obtain more up-to-date inform
 
 **Without Web Access** ❌
 
-<img width="1158" alt="image" src="https://github.com/chathub-dev/chathub/assets/321947/e3735254-b656-49cb-afc7-d1eaf4e0ad2e">
+<img width="669" alt="image" src="https://github.com/chathub-dev/chathub/assets/321947/79bb1461-8cb8-48d8-9eaa-1de1eb422c78">
 
 ***
 
 **With Web Access:** ✅
 
-<img width="1160" alt="image" src="https://github.com/chathub-dev/chathub/assets/321947/805b1b6e-cb08-465f-990a-dc16381dc092">
+<img width="668" alt="image" src="https://github.com/chathub-dev/chathub/assets/321947/181a796a-a3d9-461f-a213-287463e72df8">
