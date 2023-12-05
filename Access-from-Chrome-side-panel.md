@@ -1,11 +1,9 @@
 ## How-to
 
-Firstly, please make sure that your Chrome browser is at least at version 114.
+You can open ChatHub in side panel by following these steps:
 
-Then you can open ChatHub in side panel by following these steps:
-
-<img width="665" alt="image" src="https://github.com/chathub-dev/chathub/assets/321947/4b6886b0-3623-4888-accb-998f663899a8">
+![image](https://github.com/chathub-dev/chathub/assets/321947/7ec01225-f2d4-4ed6-8733-91c8f4a2a12d)
 
 ## Feature preview
 
-<img width="1261" alt="image" src="https://github.com/chathub-dev/chathub/assets/321947/fcef5985-b958-4461-82c8-478df2f5416d">
+![image](https://github.com/chathub-dev/chathub/assets/321947/d31a8811-437f-4696-9f24-8c42c096f5ac)
